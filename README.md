@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Nevora Events - Ready Scaffold
 
@@ -53,3 +54,7 @@ Ele contém:
 - Este scaffold usa armazenamento em memória (arrays). Para produção, substitua por um banco (Postgres, Supabase, MongoDB).
 - O token JWT padrão está em `.env` (JWT_SECRET). Mude para uma string forte.
 - Posso fornecer passo a passo para migrar para Supabase e deploy no Vercel/Render.
+=======
+# nevora-events
+Official repository for NEVORA EVENTS — AI-powered Web3 ticketing, marketplace, affiliates, escrow, payouts, offline validation and Nevora Wallet.
+>>>>>>> 2c51f5f3db9c9b0027495a59035e11cd88823559
